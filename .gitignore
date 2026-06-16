@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+chunks_site/
+chunks_*/
+.vercel
+*.log
+.DS_Store
+Thumbs.db
